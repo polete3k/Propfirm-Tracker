@@ -1,5 +1,5 @@
 // Cachea la app para abrirla rápido y sin conexión. Los datos van siempre a Supabase.
-const CACHE = 'pft-v1';
+const CACHE = 'pft-v2';
 const SHELL = ['./', 'index.html', 'app.js', 'config.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
